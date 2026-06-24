@@ -1,0 +1,94 @@
+* {
+  font-family: cinzel !important;
+}
+
+.cart {
+    width: 100%;
+    height: 100vh;
+    background: black;
+    z-index: 879 !important;
+    position: fixed;
+    top: 0px;
+    left: 0px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: all .7s ease-in-out;
+    /* clip-path: polygon(0 0, 0 0, 0 100%, 0% 100%); */
+    gap: 100px;
+    perspective: 1000px;
+}
+
+@font-face {
+  font-family: cinzel;
+  src: url("cinzel.ttf");
+}
+
+.button_end {
+    font-size: 155px;
+    background: transparent;
+    color: tan;
+    cursor: pointer;
+}
+
+.okay {
+    position: absolute;
+    bottom: 100px;
+    background: transparent;
+    color: tan;
+    box-shadow: 0 0 3px tan, 0 0 3px tan inset, 0 0 3px tan;
+    font-size: 25px;
+    padding: 10px 35px;
+}
+
+input {
+    padding: 14px 36px;
+    background: #111;
+    border-top: 1px solid tan;
+    border-left: 1px solid tan;
+    font-size: 25px;
+    color: tan;
+    width: 500px;
+    text-align: right;
+}
+
+.button_end {
+    color: black;
+    cursor: pointer;
+
+    svg {
+        filter: drop-shadow(0 0 3px tan) drop-shadow(0 0 3px tan) drop-shadow(0 0 3px tan);
+    }
+}
+
+.panel_cart {
+    width: 700px;
+    height: 400px;
+    position: relative;
+    perspective: 1000px;
+    transform-style: preserve-3d;
+}
+
+.front {
+    background: url("../src/upDown/cardFront.png");
+    background-size: 165% 255%;
+    background-position: 50% 9%;
+}
+
+.back {
+    background: url("../src/upDown/cardBack.png");
+    background-size: 163% 257%;
+    background-position: 50% 82%;
+    transform: translateZ(-2px) rotateY(-180deg);
+}
+
+.front,
+.back {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+}
+
+
+
+
